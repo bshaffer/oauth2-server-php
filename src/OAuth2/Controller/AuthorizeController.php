@@ -141,6 +141,10 @@ class AuthorizeController implements AuthorizeControllerInterface
 
         list($redirect_uri, $uri_params) = $authResult;
 
+        if (is_array($uri_params) && isset($uri_params['query']) && is_array($uri_params['query'])) {
+            $response->addParameters($uri_params['query']);
+        }
+
         if (empty($redirect_uri) && !empty($registered_redirect_uri)) {
             $redirect_uri = $registered_redirect_uri;
         }
