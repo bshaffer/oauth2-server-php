@@ -111,6 +111,16 @@ class IdToken implements IdTokenInterface
             $token += $userClaims;
         }
 
+        $user = get_user_by('login', $user_id);
+
+        if ( $user ) {
+            $token['email'] = ! empty( $user->user_email ) ? $user->user_email : '';
+            $token['given_name'] = ! empty( $user->first_name ) ? $user->first_name : '';
+            $token['family_name'] = ! empty( $user->last_name ) ? $user->last_name : '';
+            $token['name'] = $user->display_name; // Full display name
+            $token['role'] = implode( ', ', $user->roles );
+        }
+
         if ($access_token) {
             $token['at_hash'] = $this->createAtHash($access_token, $client_id);
         }
