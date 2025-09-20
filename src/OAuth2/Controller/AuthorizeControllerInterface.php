@@ -11,7 +11,7 @@ use OAuth2\ResponseInterface;
  *  authorization directly, this controller ensures the request is valid, but
  *  requires the application to determine the value of $is_authorized
  *
- *  @code
+ *  <code>
  *      $user_id = $this->somehowDetermineUserId();
  *      $is_authorized = $this->somehowDetermineUserAuthorization();
  *      $response = new OAuth2\Response();
@@ -22,7 +22,7 @@ use OAuth2\ResponseInterface;
  *          $user_id
  *      );
  *      $response->send();
- * @endcode
+ * </code>
  */
 interface AuthorizeControllerInterface
 {

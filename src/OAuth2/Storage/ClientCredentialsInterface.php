@@ -21,7 +21,6 @@ interface ClientCredentialsInterface extends ClientInterface
      *
      * @return
      * TRUE if the client credentials are valid, and MUST return FALSE if it isn't.
-     * @endcode
      *
      * @see http://tools.ietf.org/html/rfc6749#section-3.1
      *
@@ -38,7 +37,6 @@ interface ClientCredentialsInterface extends ClientInterface
      *
      * @return
      * TRUE if the client is public, and FALSE if it isn't.
-     * @endcode
      *
      * @see http://tools.ietf.org/html/rfc6749#section-2.3
      * @see https://github.com/bshaffer/oauth2-server-php/issues/257

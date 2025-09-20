@@ -32,7 +32,7 @@ interface AuthorizationCodeInterface
      *
      * @return
      * An associative array as below, and NULL if the code is invalid
-     * @code
+     * <code>
      * return array(
      *     "client_id"    => CLIENT_ID,      // REQUIRED Stored client identifier
      *     "user_id"      => USER_ID,        // REQUIRED Stored user identifier
@@ -40,7 +40,7 @@ interface AuthorizationCodeInterface
      *     "redirect_uri" => REDIRECT_URI,   // REQUIRED Stored redirect URI
      *     "scope"        => SCOPE,          // OPTIONAL Stored scope values in space-separated string
      * );
-     * @endcode
+     * </code>
      *
      * @see http://tools.ietf.org/html/rfc6749#section-4.1
      *

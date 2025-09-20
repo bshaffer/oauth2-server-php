@@ -10,13 +10,13 @@ use OAuth2\ResponseInterface;
  *  call verifyResourceRequest in order to determine if the request
  *  contains a valid token.
  *
- * @code
+ * <code>
  *     if (!$resourceController->verifyResourceRequest(OAuth2\Request::createFromGlobals(), $response = new OAuth2\Response())) {
  *         $response->send(); // authorization failed
  *         die();
  *     }
  *     return json_encode($resource); // valid token!  Send the stuff!
- * @endcode
+ * </code>
  */
 interface ResourceControllerInterface
 {

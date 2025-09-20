@@ -18,7 +18,7 @@ interface AccessTokenInterface
      * @param string $oauth_token - oauth_token to be check with.
      *
      * @return array|null - An associative array as below, and return NULL if the supplied oauth_token is invalid:
-     * @code
+     * <code>
      *     array(
      *         'expires'   => $expires,   // Stored expiration in unix timestamp.
      *         'client_id' => $client_id, // (optional) Stored client identifier.
@@ -26,7 +26,7 @@ interface AccessTokenInterface
      *         'scope'     => $scope,     // (optional) Stored scope values in space-separated string.
      *         'id_token'  => $id_token   // (optional) Stored id_token (if "use_openid_connect" is true).
      *     );
-     * @endcode
+     * </code>
      *
      * @ingroup oauth2_section_7
      */
