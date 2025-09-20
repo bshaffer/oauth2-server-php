@@ -30,12 +30,12 @@ class RefreshToken implements GrantTypeInterface
     /**
      * @param RefreshTokenInterface $storage - REQUIRED Storage class for retrieving refresh token information
      * @param array                 $config  - OPTIONAL Configuration options for the server
-     * @code
+     * <code>
      *     $config = array(
      *         'always_issue_new_refresh_token' => true, // whether to issue a new refresh token upon successful token request
      *         'unset_refresh_token_after_use' => true // whether to unset the refresh token after after using
      *     );
-     * @endcode
+     * </code>
      */
     public function __construct(RefreshTokenInterface $storage, $config = array())
     {

@@ -69,14 +69,14 @@ class AuthorizeController implements AuthorizeControllerInterface
      *                                       keys are "code" and "token"
      * @param array           $config        OPTIONAL Configuration options for the server:
      * @param ScopeInterface  $scopeUtil     OPTIONAL Instance of OAuth2\ScopeInterface to validate the requested scope
-     * @code
+     * <code>
      *     $config = array(
      *         'allow_implicit' => false,            // if the controller should allow the "implicit" grant type
      *         'enforce_state'  => true              // if the controller should require the "state" parameter
      *         'require_exact_redirect_uri' => true, // if the controller should require an exact match on the "redirect_uri" parameter
      *         'redirect_status_code' => 302,        // HTTP status code to use for redirect responses
      *     );
-     * @endcode
+     * </code>
      */
     public function __construct(ClientInterface $clientStorage, array $responseTypes = array(), array $config = array(), ?ScopeInterface $scopeUtil = null)
     {

@@ -21,12 +21,12 @@ class HttpBasic implements ClientAssertionTypeInterface
 
     /**
      * Config array $config should look as follows:
-     * @code
+     * <code>
      *     $config = array(
      *         'allow_credentials_in_request_body' => true, // whether to look for credentials in the POST body in addition to the Authorize HTTP Header
      *         'allow_public_clients'  => true              // if true, "public clients" (clients without a secret) may be authenticated
      *     );
-     * @endcode
+     * </code>
      *
      * @param ClientCredentialsInterface $storage Storage
      * @param array                      $config  Configuration options for the server
@@ -101,12 +101,12 @@ class HttpBasic implements ClientAssertionTypeInterface
      * @param RequestInterface  $request
      * @param ResponseInterface $response
      * @return array|null A list containing the client identifier and password, for example:
-     * @code
+     * <code>
      *     return array(
      *         "client_id"     => CLIENT_ID,        // REQUIRED the client id
      *         "client_secret" => CLIENT_SECRET,    // OPTIONAL the client secret (may be omitted for public clients)
      *     );
-     * @endcode
+     * </code>
      *
      * @see http://tools.ietf.org/html/rfc6749#section-2.3.1
      *

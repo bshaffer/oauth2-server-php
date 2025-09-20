@@ -10,10 +10,10 @@ use OAuth2\ResponseInterface;
  *  it is called to handle all grant types the application supports.
  *  It also validates the client's credentials
  *
- * @code
+ * <code>
  *     $tokenController->handleTokenRequest(OAuth2\Request::createFromGlobals(), $response = new OAuth2\Response());
  *     $response->send();
- * @endcode
+ * </code>
  */
 interface TokenControllerInterface
 {
