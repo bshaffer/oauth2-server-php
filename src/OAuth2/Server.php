@@ -516,7 +516,7 @@ class Server implements ResourceControllerInterface,
     {
         $key = $this->normalizeResponseType($key);
 
-        if (isset($this->responseTypeMap[$key])) {
+        if (null !== $key && isset($this->responseTypeMap[$key])) {
             if (!$responseType instanceof $this->responseTypeMap[$key]) {
                 throw new \InvalidArgumentException(sprintf('responseType of type "%s" must implement interface "%s"', $key, $this->responseTypeMap[$key]));
             }
